@@ -1,0 +1,12 @@
+{
+  "name": "agy-setup",
+  "displayName": "Antigravity Workspace Setup",
+  "version": "1.0.0",
+  "description": "Analyze a workspace and recommend tailored Antigravity (agy) automations: .agents/skills.json exclude lists, AGENTS.md, hooks, skills, subagents, MCP servers, and plugins.",
+  "author": {
+    "name": "Mateus Bandeira"
+  },
+  "homepage": "https://github.com/Mateus-Band/Antigravity-Setup",
+  "repository": "https://github.com/Mateus-Band/Antigravity-Setup",
+  "license": "Apache-2.0"
+}
